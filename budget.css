@@ -1,0 +1,36 @@
+/* Tiana personal budget tracker css */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: rgb(240, 158, 213);
+    color: rgb(4, 3, 3);
+
+}
+/* Styling for buttons */
+.btn {
+     padding: 20px 40px;
+      margin: 12px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      border-radius: 15px;
+      background-color: white;
+      color: rgb(4, 3, 3); /* drop shadow */
+      transition: transform 0.15s ease , box-shadow 0.15s ease; /* make animation change gradually */
+    }
+    /* Styles the buttons when user hovers the mouse over */
+    .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    }
+    
+    /* Styles the buttons when user clicks on it */
+    .btn:active {
+    transform: translateY(1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
