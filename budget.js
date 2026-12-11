@@ -97,7 +97,7 @@ function calcBudgetAvg() {
             name: 'Uh Oh',
             bg: '#6fe396',
             text: '#120808',
-            message: 'You Overspent But You got this!'},
+            message: 'You overspent but You got this!'},
         };
     
     /* Create a function to change the page info when buttons are clicked */
