@@ -9,7 +9,7 @@ let entryBudget = 0;
 // Ask user for their name
 let userName = prompt(`Please enter your name`);
  if (userName === null) {
-    alert("You cancelled entering your name");
+    alert("You canceled entering your name");
 } else if (userName.trim() === "") {
     alert ("You must enter your name");
 } else {
@@ -20,7 +20,7 @@ let userName = prompt(`Please enter your name`);
 // Show user the total budget and average budget spent by using switch
 let budget = calcBudgetAvg();
 if (budget === null) {
-    alert ("You cancelled entering your budget")
+    alert ("You canceled entering your budget")
 } else 
    switch (entryBudget) {
     case 0:
