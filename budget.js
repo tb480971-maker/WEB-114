@@ -17,7 +17,7 @@ let userName = prompt(`Please enter your name`);
 }
 
 // Ask user for this week's total budget spent
-// Show user the total budget and average budget spent by using switch
+// Show user the total budget and average budget spent using switch
 let budget = calcBudgetAvg();
 if (budget === null) {
     alert ("You canceled entering your budget")
