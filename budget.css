@@ -16,8 +16,8 @@ body {
       border: none;
       border-radius: 15px;
       background-color: white;
-      color: rgb(4, 3, 3); /* drop shadow */
-      transition: transform 0.15s ease , box-shadow 0.15s ease; /* make animation change gradually */
+      color: rgb(4, 3, 3); 
+      transition: transform 0.15s ease , box-shadow 0.15s ease; 
     }
     /* Styles the buttons when user hovers the mouse over */
     .btn:hover {
